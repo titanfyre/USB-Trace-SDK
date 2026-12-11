@@ -95,11 +95,6 @@ Product-specific keys obtain signed per-handle permissions lasting at most one h
 
 ## Build and integration
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 Use Visual Studio 2022 Desktop C++, CMake and a Windows SDK on x64. Public app builds do not require a WDK or kernel-source build.
 
